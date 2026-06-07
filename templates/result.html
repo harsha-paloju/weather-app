@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Result</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="weather-card">
+
+        <h1>🌦 Weather Report</h1>
+
+        <div class="weather-info">
+            <p><strong>📍 City:</strong> {{ city }}</p>
+        </div>
+
+        <div class="weather-info">
+            <p><strong>☁ Weather:</strong> {{ weather }}</p>
+        </div>
+
+        <div class="weather-info">
+            <p><strong>🔥 Highest Temp:</strong> {{ max_temp }} °C</p>
+        </div>
+
+        <div class="weather-info">
+            <p><strong>❄ Lowest Temp:</strong> {{ min_temp }} °C</p>
+        </div>
+
+        <div class="weather-info">
+            <p><strong>💧 Humidity:</strong> {{ humidity }} %</p>
+        </div>
+
+        {% if wind_speed %}
+        <div class="weather-info">
+            <p><strong>🌬 Wind Speed:</strong> {{ wind_speed }} m/s</p>
+        </div>
+        {% endif %}
+
+        <a href="/" class="back-btn">
+            Search Another City
+        </a>
+
+    </div>
+
+</body>
+</html>

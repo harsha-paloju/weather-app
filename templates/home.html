@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Know Weather In Your City 🌤️</h2>
+
+        <form action="/result" method="POST">
+
+            <div class="box">
+                <label>Enter your city</label>
+                <input
+                    type="text"
+                    name="city"
+                    placeholder="Hyderabad"
+                    required>
+            </div>
+
+            <div class="enter">
+                <button type="submit">
+                    Get Weather
+                </button>
+            </div>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
